@@ -564,17 +564,19 @@
               if (!isPlayable) {
                 cell.classList.add('disabled');
               } else {
-                let moved = false;
-                cell.addEventListener('touchstart', () => { moved = false; });
-                cell.addEventListener('touchmove', () => { moved = true; });
+                let touchHandled = false;
+                cell.addEventListener('touchstart', () => { touchHandled = false; });
                 cell.addEventListener('touchend', (e) => {
-                  if (!moved) {
-                    e.preventDefault();
-                    makeMove(br, bc, sr, sc);
-                  }
+                  e.preventDefault();
+                  touchHandled = true;
+                  makeMove(br, bc, sr, sc);
                 });
                 cell.addEventListener('click', () => {
-                  if ('ontouchstart' in window) return;
+                  // Skip if this click was triggered by a touch event
+                  if (touchHandled) {
+                    touchHandled = false;
+                    return;
+                  }
                   makeMove(br, bc, sr, sc);
                 });
               }
