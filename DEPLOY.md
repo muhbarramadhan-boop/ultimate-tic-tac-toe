@@ -1,47 +1,40 @@
 # Deploy Ultimate Tic-Tac-Toe for Free (No Credit Card)
 
-You have 3 options to host this game for free without any payment method:
+Your code is on GitHub: https://github.com/muhbarramadhan-boop/ultimate-tic-tac-toe
 
-## Option 1: Glitch.com ✅ Best for Node.js + WebSocket
+## 🏆 Option 1: Koyeb.com ✅ RECOMMENDED (no CC needed)
 
-1. Go to **https://glitch.com** → Sign up with GitHub
-2. Click **"New Project"** → **"Import from GitHub"**
-3. Paste: `https://github.com/muhbarramadhan-boop/ultimate-tic-tac-toe`
-4. Glitch will automatically install and run it
-5. Click **"Share"** → Get your URL like `https://ultimate-ttt.glitch.me`
+1. Go to **https://app.koyeb.com/auth/signup**
+2. Click **"Continue with GitHub"**
+3. Grant access → It will show your GitHub repos
+4. Click **"Deploy"** next to `ultimate-tic-tac-toe`
+5. Click **"Deploy"** → Done in 1 minute!
 
-**Pros:** No CC needed, native Node.js + WebSocket support, easy  
-**Cons:** App sleeps after 5 min idle (but use https://uptimerobot.com free to ping it awake)
+Koyeb gives a free URL like: `https://ultimate-tic-tac-toe.koyeb.app`
 
-## Option 2: Railway.app 🚆
+## Option 2: Adaptable.io (no CC)
 
-1. Go to **https://railway.app** → Sign up with GitHub
-2. Click **"New Project"** → **"Deploy from GitHub repo"**
+1. Go to **https://adaptable.io** → **"Get Started"** → Sign in with GitHub
+2. Click **"Deploy from GitHub"**
 3. Select `ultimate-tic-tac-toe`
-4. It auto-detects Node.js - just click **"Deploy"**
+4. Template: **"Node.js"** → Start command: `node server.js`
+5. Click **"Deploy"** → Get free URL
 
-**Pros:** $5 free credit (no CC?), great for Node.js + WebSocket  
-If asked for CC, use Option 1 or 3 instead.
+## Option 3: Cyclic.sh (no CC)
 
-## Option 3: Fly.io 🪰
-
-1. Go to **https://fly.io** → Sign up with GitHub
-2. They give **$5 free credit** - some users report no CC needed
-3. Install Fly CLI and run:
-   ```
-   fly launch --from https://github.com/muhbarramadhan-boop/ultimate-tic-tac-toe
-   fly deploy
-   ```
+1. Go to **https://app.cyclic.sh** → Sign in with GitHub
+2. Click **"Deploy"** → Select repo `ultimate-tic-tac-toe`
+3. Auto-detects Node.js → Just click **"Deploy"**
 
 ---
 
-## Quickest: Glitch (no CC, no setup)
+## 🤷‍♂️ Quickest: Just use the tunnel while your PC is on
 
-**Just go to** https://glitch.com → Sign up → New Project → Import from GitHub → paste:
-```
-https://github.com/muhbarramadhan-boop/ultimate-tic-tac-toe
-```
+Your game is currently running at the URL shown in the terminal.  
+Keep that terminal window open and your friends can play.
 
-Your game will be live in 1 minute at `https://ultimate-ttt.glitch.me` or similar.  
-
-To keep it from sleeping (free): use https://uptimerobot.com to ping it every 5 minutes.
+To restart later:
+1. Double-click **`start-game.bat`**
+2. Wait for the server to start (shows URLs)
+3. Share the **Public URL** (the `lhr.life` URL)
+4. Send the URL + your room code to friends via WhatsApp
