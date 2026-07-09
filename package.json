@@ -1,0 +1,17 @@
+{
+  "name": "ultimate-tic-tac-toe",
+  "version": "1.0.0",
+  "description": "Ultimate Tic-Tac-Toe - multiplayer web game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.0",
+    "socket.io": "^4.8.0",
+    "uuid": "^11.0.0"
+  }
+}
